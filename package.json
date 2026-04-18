@@ -1,0 +1,27 @@
+{
+  "name": "derm-ref",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "ingest:isic": "python3 scripts/ingest_isic.py --csv ../../DermData/derm12345_metadata_2026-04-17.csv --out-dir seeds/",
+    "ingest:dermnetold": "python3 scripts/ingest_dermnetold.py --root ../../DermData/dermnetold --out-dir seeds/"
+  },
+  "dependencies": {
+    "next": "^14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.3",
+    "typescript": "^5.4.5"
+  }
+}

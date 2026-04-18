@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Build output
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Environment (never commit .env.local — it has per-machine paths)
+.env
+.env.local
+.env*.local
+!.env.example
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Claude Code local state
+.claude/
+
+# -----------------------------------------------------------------------------
+# Image pipeline — Tier 4 (dev-only) datasets must never be committed
+# See IMAGES.md §"Tier 4 — Dev-only"
+# -----------------------------------------------------------------------------
+.dev-only/
+data/dev-only/
+images/staging/
+images/originals/
+
+# Dermnetold seeds reference local-only file paths (DermData outside the repo).
+# Generated per-machine by scripts/ingest_dermnetold.py.
+seeds/dermnetold_*.json
+
+# Local secrets
+*.pem
+*.key
+consent-documents/

@@ -1,0 +1,11 @@
+[
+  {
+    "slug_key": "isic-archive",
+    "name": "ISIC Archive",
+    "base_url": "https://api.isic-archive.com/",
+    "default_license": "CC_BY",
+    "attribution_template": "Image courtesy of {contributor} via ISIC Archive ({license})",
+    "terms_url": "https://www.isic-archive.com/terms-of-use",
+    "notes_md": "International Skin Imaging Collaboration dermoscopy archive. CC-BY subset used. Download via isic-cli."
+  }
+]
